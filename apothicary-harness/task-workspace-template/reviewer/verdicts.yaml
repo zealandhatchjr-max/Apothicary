@@ -1,0 +1,24 @@
+review_verdict:
+  task_id: ""
+  verdict: "accepted | rejected"
+  reason_summary: ""
+  accepted_goal_match: "pass | fail"
+  deliverables_present: "pass | fail"
+  constraints_respected: "pass | fail"
+  evidence_sufficient: "pass | fail"
+  tests_or_checks: "pass | fail | not_applicable | not_run"
+  failure_type: "NONE | PLAN_ERROR | RESEARCH_GAP | IMPLEMENTATION_ERROR | TEST_FAILURE | SCOPE_MISMATCH | PERMISSION_BLOCK | AMBIGUOUS_INTENT | CONTEXT_OVERFLOW"
+  failure_signature: ""
+  failed_requirements: []
+  rework_request:
+    target_role: "Planner | Researcher | Worker | Pause | Failed | None"
+    required_changes: []
+  recommended_next_route: "Done | Review | Planner | Researcher | Worker | Pause | Failed"
+  confidence: "low | medium | high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs: []
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low | medium | high"
+

@@ -1,0 +1,48 @@
+route_decisions:
+  - route_decision:
+      step: 1
+      timestamp: "2026-05-23"
+      from_role: "Supervisor"
+      to_role: "Reviewer"
+      decision_type: "REVIEW"
+      reason: "Supervisor completed its controlled step and Supervisor routed to Reviewer."
+      input_refs:
+        - "accepted-backbrief.md"
+      expected_output_refs:
+        - "deliverables/final-supervisor-report.md"
+      evidence_refs:
+        - "evidence/test-results/validation-results.md"
+      material_progress:
+        made: true
+        evidence: "Controlled artifact evidence was written for this route."
+        artifact_refs:
+          - "route-decisions.yaml"
+      reviewer_rejection_count_total: 20
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 2
+      timestamp: "2026-05-23"
+      from_role: "Reviewer"
+      to_role: "Pause"
+      decision_type: "PAUSE"
+      reason: "MAX_REVIEW_REWORK_LIMIT_REACHED is recoverable or policy-bounded, so Supervisor recommends Pause rather than Failed."
+      input_refs:
+        - "accepted-backbrief.md"
+      expected_output_refs:
+        - "deliverables/final-supervisor-report.md"
+      evidence_refs:
+        - "evidence/test-results/validation-results.md"
+      material_progress:
+        made: true
+        evidence: "Controlled artifact evidence was written for this route."
+        artifact_refs:
+          - "route-decisions.yaml"
+      reviewer_rejection_count_total: 20
+      failure_signature: "REVIEW_LIMIT_REACHED"
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers:
+        - "MAX_REVIEW_REWORK_LIMIT_REACHED"

@@ -1,0 +1,26 @@
+handoff:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  step: 5
+  from_role: "Reviewer"
+  to_role_or_supervisor: "Supervisor"
+  handoff_type: "review_verdict"
+  summary: "Reviewer accepted the deliverable and recommends Done to Supervisor."
+  completed_work:
+    - "Validated required artifacts and constraints."
+    - "Checked evidence and final report presence."
+  key_findings:
+    - "No rework required."
+  open_questions: []
+  blockers: []
+  artifact_refs:
+    - "reviewer/verdicts.yaml"
+    - "deliverables/final-supervisor-report.md"
+  recommended_next_route: "Done"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "reviewer/verdicts.yaml"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

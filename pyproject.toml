@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apothicary"
+version = "0.1.0"
+description = "A small AI-agent harness scaffold."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Apothicary contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

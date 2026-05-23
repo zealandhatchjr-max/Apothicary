@@ -1,0 +1,24 @@
+review_verdict:
+  task_id: "APOTH-HARNESS-TEST-004-SELF-REVIEW"
+  verdict: "accepted"
+  reason_summary: "Reviewer validated Self-review test and accepted the expected Done recommendation."
+  accepted_goal_match: "pass"
+  deliverables_present: "pass"
+  constraints_respected: "pass"
+  evidence_sufficient: "pass"
+  tests_or_checks: "pass"
+  failure_type: "NONE"
+  failure_signature: ""
+  failed_requirements: []
+  rework_request:
+    target_role: "None"
+    required_changes: []
+  recommended_next_route: "Done"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "route-decisions.yaml"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

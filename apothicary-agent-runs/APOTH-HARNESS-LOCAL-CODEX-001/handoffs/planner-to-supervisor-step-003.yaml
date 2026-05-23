@@ -1,0 +1,27 @@
+handoff:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  step: 3
+  from_role: "Planner"
+  to_role_or_supervisor: "Supervisor"
+  handoff_type: "revised_executable_plan"
+  summary: "Planner revised to plan version 2 based on research and marked Worker ready."
+  completed_work:
+    - "Plan version incremented."
+    - "Worker file-change scope confirmed."
+  key_findings:
+    - "Worker may modify harness docs, templates, scripts, and current run artifacts only."
+  open_questions: []
+  blockers: []
+  artifact_refs:
+    - "planner/planner-state.yaml"
+    - "planner/execution-plan.md"
+  recommended_next_route: "Worker"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "researcher/research-state.yaml"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"
+

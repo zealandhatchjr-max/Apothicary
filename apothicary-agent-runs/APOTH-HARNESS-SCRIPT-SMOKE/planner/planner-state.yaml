@@ -1,0 +1,20 @@
+planner_state:
+  task_id: ""
+  plan_version: 1
+  goal_interpretation: ""
+  assumptions: []
+  strategy: ""
+  required_research_questions: []
+  required_permissions: []
+  required_tools: []
+  likely_files_or_areas: []
+  worker_ready: false
+  recommended_next_route: "Researcher | Worker | Pause | Failed"
+  confidence: "low | medium | high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs: []
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low | medium | high"
+

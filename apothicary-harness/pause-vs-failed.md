@@ -1,0 +1,31 @@
+# Pause Versus Failed
+
+Pause means blocked but potentially recoverable.
+
+Pause reasons:
+- MISSING_PERMISSION
+- MISSING_TOOL
+- MISSING_SKILL
+- NEEDS_COMMANDER_CLARIFICATION
+- NON_PROGRESS_LOOP
+- MAX_REVIEW_REWORK_LIMIT_REACHED
+- BUDGET_EXCEEDED
+- CONTEXT_OVERFLOW
+- EXTERNAL_DEPENDENCY
+- TOOL_FAILURE
+- CONTEXT_CONFLICT
+- RISK_ESCALATION
+
+Failed means the Supervisor believes the accepted goal cannot be achieved under the current task contract and available environment.
+
+Failed reasons:
+- IMPOSSIBLE_WITH_AVAILABLE_TOOLS
+- CONTRADICTORY_GOAL
+- REQUIRED_DATA_UNAVAILABLE
+- EXTERNAL_SYSTEM_CANNOT_SUPPORT_REQUEST
+- CANNOT_DECOMPOSE_TO_FIT_CONTEXT
+- SAFETY_OR_POLICY_BLOCK
+- RUNTIME_AGENT_ERROR_UNRECOVERABLE
+
+When unsure, recommend Pause.
+

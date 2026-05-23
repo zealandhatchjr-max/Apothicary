@@ -1,0 +1,54 @@
+worker_state:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  source_plan:
+    artifact_ref: "planner/execution-plan.md"
+    plan_version: 2
+    note: "Worker executed from Supervisor handoff plus Planner plan version 2 after Researcher findings sharpened validation."
+  work_completed:
+    - "Created `AGENTS.md`."
+    - "Created `apothicary-harness/` docs, policies, schemas, and template files."
+    - "Created safe helper script for `apothicary-agent-runs/<task-id>/` workspaces."
+    - "Created current run artifacts and validation run workspace."
+    - "Ran inventory, helper script, no-overwrite, package, and Python unittest checks."
+  files_changed:
+    - "AGENTS.md"
+    - "apothicary-harness/"
+    - "apothicary-agent-runs/APOTH-HARNESS-LOCAL-CODEX-001/"
+    - "apothicary-agent-runs/APOTH-TEST-001/"
+    - "scripts/create-apothicary-agent-run-template.js"
+  commands_run:
+    - command: "node scripts/create-apothicary-agent-run-template.js APOTH-HARNESS-LOCAL-CODEX-001"
+      result: "pass"
+      evidence_ref: "evidence/test-results/validation-results.md"
+    - command: "node scripts/create-apothicary-agent-run-template.js APOTH-TEST-001"
+      result: "pass"
+      evidence_ref: "evidence/test-results/validation-results.md"
+    - command: "node scripts/create-apothicary-agent-run-template.js APOTH-TEST-001"
+      result: "fail"
+      evidence_ref: "evidence/test-results/validation-results.md"
+    - command: "python -m unittest discover -s tests"
+      result: "pass"
+      evidence_ref: "evidence/test-results/validation-results.md"
+    - command: "npm run lint"
+      result: "not_run"
+      evidence_ref: "evidence/test-results/validation-results.md"
+    - command: "npm run build"
+      result: "not_run"
+      evidence_ref: "evidence/test-results/validation-results.md"
+  deliverables:
+    - "apothicary-harness/README.md"
+    - "apothicary-harness/task-workspace-template/"
+    - "scripts/create-apothicary-agent-run-template.js"
+    - "deliverables/final-supervisor-report.md"
+  blockers: []
+  recommended_next_route: "Reviewer"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "planner/execution-plan.md"
+      - "worker/changed-files.md"
+      - "evidence/test-results/validation-results.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

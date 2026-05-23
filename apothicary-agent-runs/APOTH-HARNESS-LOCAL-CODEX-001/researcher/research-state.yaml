@@ -1,0 +1,30 @@
+research_state:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  answered_questions:
+    - question: "What files already exist in the repo?"
+      answer: "A small Python scaffold exists with README, pyproject, examples, src/apothicary, and tests."
+      evidence_ref: "evidence/terminal-output/repo-inventory.md"
+      confidence: "high"
+    - question: "Is npm lint/build available?"
+      answer: "No package.json is present, so npm run lint and npm run build are not applicable."
+      evidence_ref: "evidence/test-results/validation-results.md"
+      confidence: "high"
+    - question: "Which validation checks are appropriate?"
+      answer: "Required-file inventory, helper script creation and no-overwrite behavior, and existing Python unittest discovery are appropriate."
+      evidence_ref: "evidence/test-results/validation-results.md"
+      confidence: "high"
+  unresolved_questions: []
+  findings_that_change_plan:
+    - "Validation plan should use bundled Node and Python because plain python/py were not available earlier in this shell."
+    - "npm lint/build should be recorded as not applicable because package.json is absent."
+  recommended_next_route: "Planner"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+      - "evidence/terminal-output/repo-inventory.md"
+      - "evidence/test-results/validation-results.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

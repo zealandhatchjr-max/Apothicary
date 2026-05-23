@@ -1,0 +1,26 @@
+worker_state:
+  task_id: "APOTH-HARNESS-TEST-004-SELF-REVIEW"
+  source_plan:
+    artifact_ref: "planner/execution-plan.md"
+    plan_version: 1
+    note: "Worker used Supervisor handoff plus latest executable Planner output."
+  work_completed:
+    - "Completed controlled artifacts for Self-review test."
+  files_changed:
+    - "apothicary-agent-runs/APOTH-HARNESS-TEST-004-SELF-REVIEW/"
+  commands_run:
+    - command: "Controlled artifact simulation"
+      result: "pass"
+      evidence_ref: "evidence/test-results/validation-results.md"
+  deliverables:
+    - "deliverables/final-supervisor-report.md"
+  blockers: []
+  recommended_next_route: "Reviewer"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "planner/planner-state.yaml"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

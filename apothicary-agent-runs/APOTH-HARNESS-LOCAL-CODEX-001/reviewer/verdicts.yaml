@@ -1,0 +1,27 @@
+review_verdict:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  verdict: "accepted"
+  reason_summary: "Required harness docs, schemas, template files, helper script, validation run, and current task-run artifacts are present. Constraints were respected."
+  accepted_goal_match: "pass"
+  deliverables_present: "pass"
+  constraints_respected: "pass"
+  evidence_sufficient: "pass"
+  tests_or_checks: "pass"
+  failure_type: "NONE"
+  failure_signature: ""
+  failed_requirements: []
+  rework_request:
+    target_role: "None"
+    required_changes: []
+  recommended_next_route: "Done"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "worker/worker-state.yaml"
+      - "worker/changed-files.md"
+      - "evidence/test-results/validation-results.md"
+      - "deliverables/final-supervisor-report.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

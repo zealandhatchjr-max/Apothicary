@@ -1,0 +1,23 @@
+handoff:
+  task_id: "APOTH-HARNESS-TEST-018-FAILED-DATA-UNAVAILABLE"
+  step: 2
+  from_role: "Planner"
+  to_role_or_supervisor: "Failed"
+  handoff_type: "FAIL"
+  summary: "REQUIRED_DATA_UNAVAILABLE makes the accepted task impossible under the current task contract."
+  completed_work:
+    - "Controlled route evidence written."
+  key_findings: []
+  open_questions: []
+  blockers: []
+  artifact_refs:
+    - "route-decisions.yaml"
+  recommended_next_route: "Failed"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

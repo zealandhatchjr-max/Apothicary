@@ -1,0 +1,24 @@
+planner_state:
+  task_id: "APOTH-HARNESS-TEST-004-SELF-REVIEW"
+  plan_version: 1
+  goal_interpretation: "Self-review test"
+  assumptions:
+    - "Controlled harness validation run."
+  strategy: "Use role-separated artifacts and Supervisor route decisions."
+  required_research_questions:
+    - "What evidence validates this test?"
+  required_permissions: []
+  required_tools:
+    - "Local filesystem"
+  likely_files_or_areas:
+    - "apothicary-agent-runs/APOTH-HARNESS-TEST-004-SELF-REVIEW/"
+  worker_ready: true
+  recommended_next_route: "Worker"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

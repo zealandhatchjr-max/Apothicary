@@ -1,0 +1,19 @@
+research_state:
+  task_id: "APOTH-HARNESS-TEST-005-RESEARCH-TO-PLANNER"
+  answered_questions:
+    - question: "What evidence validates this test?"
+      answer: "Validated findings_that_change_plan, Researcher to Planner route, plan_version 2, and Worker source_plan.plan_version 2."
+      evidence_ref: "evidence/test-results/validation-results.md"
+      confidence: "high"
+  unresolved_questions: []
+  findings_that_change_plan: 
+    - "Research sharpened the plan and requires Planner plan_version 2 before Worker."
+  recommended_next_route: "Planner"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "researcher/research-report.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

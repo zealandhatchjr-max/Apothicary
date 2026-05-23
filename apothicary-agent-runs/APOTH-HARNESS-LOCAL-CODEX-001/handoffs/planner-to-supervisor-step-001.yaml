@@ -1,0 +1,26 @@
+handoff:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  step: 1
+  from_role: "Planner"
+  to_role_or_supervisor: "Supervisor"
+  handoff_type: "initial_plan"
+  summary: "Planner identified required harness deliverables and research questions."
+  completed_work:
+    - "Initial plan created."
+  key_findings: []
+  open_questions:
+    - "Repo structure and validation commands need confirmation."
+  blockers: []
+  artifact_refs:
+    - "planner/planner-state.yaml"
+    - "planner/execution-plan.md"
+  recommended_next_route: "Researcher"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"
+

@@ -1,0 +1,147 @@
+route_decisions:
+  - route_decision:
+      step: 1
+      timestamp: "2026-05-23"
+      from_role: "Supervisor"
+      to_role: "Planner"
+      decision_type: "PLAN"
+      reason: "Accepted task requires a non-trivial harness implementation with many durable artifacts."
+      input_refs:
+        - "accepted-backbrief.md"
+      expected_output_refs:
+        - "planner/planner-state.yaml"
+        - "planner/execution-plan.md"
+      evidence_refs: []
+      material_progress:
+        made: true
+        evidence: "Task workspace created from template."
+        artifact_refs:
+          - "accepted-backbrief.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 2
+      timestamp: "2026-05-23"
+      from_role: "Planner"
+      to_role: "Researcher"
+      decision_type: "RESEARCH"
+      reason: "Repo structure, existing scripts, package manager availability, and validation commands needed confirmation."
+      input_refs:
+        - "planner/planner-state.yaml"
+      expected_output_refs:
+        - "researcher/research-state.yaml"
+        - "researcher/research-report.md"
+        - "researcher/repo-map.md"
+      evidence_refs: []
+      material_progress:
+        made: true
+        evidence: "Initial plan identified required research questions."
+        artifact_refs:
+          - "planner/execution-plan.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 3
+      timestamp: "2026-05-23"
+      from_role: "Researcher"
+      to_role: "Planner"
+      decision_type: "PLAN"
+      reason: "Research sharpened the implementation and validation plan: no package.json exists, existing Python tests are available, and script validation requires bundled Node."
+      input_refs:
+        - "researcher/research-state.yaml"
+      expected_output_refs:
+        - "planner/planner-state.yaml"
+        - "planner/execution-plan.md"
+      evidence_refs:
+        - "evidence/terminal-output/repo-inventory.md"
+      material_progress:
+        made: true
+        evidence: "Research answered open questions and avoided raw-research execution by routing back to Planner."
+        artifact_refs:
+          - "researcher/research-report.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 4
+      timestamp: "2026-05-23"
+      from_role: "Planner"
+      to_role: "Worker"
+      decision_type: "EXECUTE"
+      reason: "Planner version 2 produced an executable file-change scope for harness docs, templates, scripts, and current task-run artifacts."
+      input_refs:
+        - "planner/planner-state.yaml"
+        - "planner/execution-plan.md"
+      expected_output_refs:
+        - "worker/worker-state.yaml"
+        - "worker/work-log.md"
+        - "worker/changed-files.md"
+      evidence_refs: []
+      material_progress:
+        made: true
+        evidence: "Executable plan and file-change scope confirmed."
+        artifact_refs:
+          - "planner/execution-plan.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 5
+      timestamp: "2026-05-23"
+      from_role: "Worker"
+      to_role: "Reviewer"
+      decision_type: "REVIEW"
+      reason: "Worker completed implementation and recorded validation evidence."
+      input_refs:
+        - "worker/worker-state.yaml"
+        - "worker/work-log.md"
+        - "worker/changed-files.md"
+      expected_output_refs:
+        - "reviewer/verdicts.yaml"
+        - "reviewer/reviewer-state.yaml"
+      evidence_refs:
+        - "evidence/test-results/validation-results.md"
+      material_progress:
+        made: true
+        evidence: "Harness files, script, template, and task-run artifacts were created and validated."
+        artifact_refs:
+          - "worker/changed-files.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []
+  - route_decision:
+      step: 6
+      timestamp: "2026-05-23"
+      from_role: "Reviewer"
+      to_role: "Done"
+      decision_type: "COMPLETE"
+      reason: "Reviewer accepted the deliverable and found no blockers."
+      input_refs:
+        - "reviewer/verdicts.yaml"
+      expected_output_refs:
+        - "deliverables/final-supervisor-report.md"
+      evidence_refs:
+        - "evidence/test-results/validation-results.md"
+      material_progress:
+        made: true
+        evidence: "Accepted reviewer verdict permits Supervisor to recommend Done."
+        artifact_refs:
+          - "reviewer/verdicts.yaml"
+          - "deliverables/final-supervisor-report.md"
+      reviewer_rejection_count_total: 0
+      failure_signature: null
+      repeated_failure_count: 0
+      context_risk: "low"
+      blockers: []

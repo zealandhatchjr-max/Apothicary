@@ -1,0 +1,18 @@
+research_state:
+  task_id: "APOTH-HARNESS-TEST-011-NON-PROGRESS-LOOP"
+  answered_questions:
+    - question: "What evidence validates this test?"
+      answer: "Validated same failure_signature repeated 3 times without material progress causes Pause before 20 loops."
+      evidence_ref: "evidence/test-results/validation-results.md"
+      confidence: "high"
+  unresolved_questions: []
+  findings_that_change_plan: []
+  recommended_next_route: "Pause"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "researcher/research-report.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

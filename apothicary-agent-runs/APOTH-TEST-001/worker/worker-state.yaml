@@ -1,0 +1,23 @@
+worker_state:
+  task_id: ""
+  source_plan:
+    artifact_ref: ""
+    plan_version: 0
+    note: ""
+  work_completed: []
+  files_changed: []
+  commands_run:
+    - command: ""
+      result: "pass | fail | not_run"
+      evidence_ref: ""
+  deliverables: []
+  blockers: []
+  recommended_next_route: "Reviewer | Planner | Researcher | Pause | Failed"
+  confidence: "low | medium | high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs: []
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low | medium | high"
+

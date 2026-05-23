@@ -1,0 +1,24 @@
+planner_state:
+  task_id: "APOTH-HARNESS-TEST-009-REVIEWER-PLAN-ERROR"
+  plan_version: 2
+  goal_interpretation: "Reviewer rejects plan error"
+  assumptions:
+    - "Controlled harness validation run."
+  strategy: "Use role-separated artifacts and Supervisor route decisions."
+  required_research_questions:
+    - "What evidence validates this test?"
+  required_permissions: []
+  required_tools:
+    - "Local filesystem"
+  likely_files_or_areas:
+    - "apothicary-agent-runs/APOTH-HARNESS-TEST-009-REVIEWER-PLAN-ERROR/"
+  worker_ready: true
+  recommended_next_route: "Worker"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

@@ -1,0 +1,36 @@
+planner_state:
+  task_id: "APOTH-HARNESS-LOCAL-CODEX-001"
+  plan_version: 2
+  goal_interpretation: "Create a local Codex-compatible Apothicary harness with durable instructions, docs, schemas, templates, a safe optional helper script, and process artifacts for this implementation."
+  assumptions:
+    - "This is a repository-local documentation and template harness, not LangGraph."
+    - "Native Codex subagents are not required; role-separated artifacts are sufficient."
+    - "Apothicary official status remains outside Codex."
+  strategy: "Add required Apothicary-named files, implement a safe Node helper script, create current and validation run workspaces, then validate inventory, script behavior, and appropriate repo checks."
+  required_research_questions:
+    - "What files already exist in the repo?"
+    - "Is there a package.json for npm lint/build?"
+    - "What existing tests can be run after harness-only changes?"
+  required_permissions: []
+  required_tools:
+    - "apply_patch"
+    - "PowerShell"
+    - "bundled Node.js"
+    - "bundled Python"
+  likely_files_or_areas:
+    - "AGENTS.md"
+    - "apothicary-harness/"
+    - "apothicary-agent-runs/"
+    - "scripts/create-apothicary-agent-run-template.js"
+  worker_ready: true
+  recommended_next_route: "Worker"
+  confidence: "high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs:
+      - "accepted-backbrief.md"
+      - "researcher/research-state.yaml"
+      - "researcher/research-report.md"
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low"

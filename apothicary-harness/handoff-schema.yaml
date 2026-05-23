@@ -1,0 +1,21 @@
+handoff:
+  task_id: ""
+  step: 0
+  from_role: ""
+  to_role_or_supervisor: ""
+  handoff_type: ""
+  summary: ""
+  completed_work: []
+  key_findings: []
+  open_questions: []
+  blockers: []
+  artifact_refs: []
+  recommended_next_route: ""
+  confidence: "low | medium | high"
+  context_compaction:
+    compacted: true
+    summary_written: true
+    retained_context_refs: []
+    discarded_context_policy: "Raw notes not carried forward unless referenced."
+    context_risk_after_compaction: "low | medium | high"
+
