@@ -28,5 +28,41 @@ task -> Harness -> Agent -> ModelClient -> AgentStep
                  -> ExecutionTrace
 ```
 
-The harness is deliberately small right now. Add tools, memory, policy checks,
-or provider-specific model clients as those decisions become clearer.
+The original single-agent harness remains available for small smoke tests. The
+integrated TaskForceAI worker path adds the Apothicary supervisor contract:
+
+```text
+TaskForceAI Ready task assigned to Apothicary
+  -> Winston accepted markdown brief
+  -> Supervisor
+  -> Planner -> Researcher -> Worker -> Reviewer
+  -> Done | Review | Pause | Failed
+```
+
+The Supervisor reads compact handoff packets only. Raw role logs, evidence, and
+deliverables are written under `.apothicary/runs/<task-id>/` for audit and
+debugging, but they are not carried into Supervisor context by default.
+
+TaskForceAI remains the owner of task status, permissions, audit records, and
+Mission Control UI. Apothicary claims only tasks assigned to `Apothicary` and
+marked `Ready`, then reports progress and final status through the TaskForceAI
+worker contract.
+
+## Default Role Skills
+
+Apothicary starts each role with five assigned skills from the TaskForceAI V1
+skills library. These starter bundles are part of the built-in harness contract:
+they are available without extra commander approval, while any additional
+library, external, or task-specific skill must be requested through Mission
+Control and should Pause the task until approved.
+
+- Supervisor: `routing`, `handoffs`, `context-compaction`,
+  `failure-classification`, `progress-tracking`
+- Planner: `task-decomposition`, `planning`, `constraint-reasoning`,
+  `capability-matching`, `tool-permission-assignment`
+- Researcher: `deep-research`, `web-research`, `source-quality-assessment`,
+  `technical-documentation-research`, `repo-scan`
+- Worker: `feature-implementation`, `bug-fixing`, `test-writing`,
+  `build-validation`, `refactoring`
+- Reviewer: `acceptance-criteria-validation`, `output-verification`,
+  `regression-testing`, `trace-inspection`, `final-delivery-checklist`
